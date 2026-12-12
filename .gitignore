@@ -1,0 +1,9 @@
+/data/
+/answer.csv
+*.csv
+*.csv.gz
+/.venv/
+/.idea/
+/.ipynb_checkpoints/
+__pycache__/
+.DS_Store
